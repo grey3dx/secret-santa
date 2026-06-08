@@ -45,7 +45,7 @@ def send_email(santa, subject, content_html):
         print(response.headers)
 
     except Exception as e:
-        print(e.message)
+        print(e)
 
 
 def fire_emails(ss_list):

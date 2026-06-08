@@ -2,23 +2,27 @@ previous_pairs = {
     "sandeep": [
         "abel",
         "kataria",
+        "rameez",
         "hari",
         "blessen",
         "sai",
-        "anoop"
+        "anoop",
+        "david"
     ],
     "abel": [
         "sandeep",
         "tabish",
         "david",
         "nithya",
-        "akshar"
+        "akshar",
+        "kataria"
     ],
     "kartik": [
         "adit",
         "cherian",
         "hari",
-        "shyam"
+        "shyam",
+        "blessen"
     ],
     "adit": [
         "sandeep"
@@ -26,120 +30,153 @@ previous_pairs = {
     "tabish": [
         "cherian",
         "hari",
+        "aman",
         "sandeep",
         "akshar",
         "rameez",
-        "david"
+        "david",
+        "arjun"
     ],
     "cherian": [
         "kataria",
         "ashik",
+        "hari",
         "sidhant",
         "hayley"
     ],
     "kataria": [
         "aman",
+        "sandeep",
         "blessen",
-        "shyam"
+        "shyam",
+        "aswin"
     ],
     "aman": [
         "shyam",
         "blessen",
+        "sai",
         "tabish",
         "ashik"
     ],
     "shyam": [
         "blessen",
         "cherian",
+        "david",
         "abel",
         "sandeep",
-        "sai"
+        "aswin",
+        "sai",
+        "kartik"
     ],
     "blessen": [
         "david",
         "sidhant",
         "akshar",
         "anoop",
-        "abel"
+        "abel",
+        "tabish"
     ],
     "david": [
         "hari",
         "kartik",
+        "tabish",
         "arjun",
         "sidhant",
         "hayley",
-        "rameez"
+        "rameez",
+        "anoop"
     ],
     "hari": [
         "rameez",
         "anoop",
+        "arjun",
         "aman",
         "cherian",
         "akshar",
-        "hayley"
+        "hayley",
+        "sai"
     ],
     "rameez": [
         "arjun",
         "sai",
+        "cherian",
         "shyam",
         "david",
         "kevin",
-        "aswin"
+        "aswin",
+        "leah"
     ],
     "arjun": [
         "anoop",
         "shyam",
+        "kartik",
         "kataria",
         "aman",
         "tabish",
-        "hari"
+        "hari",
+        "rameez"
     ],
     "anoop": [
         "sidhant",
         "rameez",
+        "blessen",
         "ashik",
         "sai",
         "david",
-        "arjun"
+        "arjun",
+        "kevin"
     ],
     "sidhant": [
         "ashik",
         "abel",
+        "adit",
         "sai",
-        "rameez"
+        "rameez",
     ],
     "ashik": [
         "sai",
         "arjun",
+        "sidhant",
         "kartik",
         "tabish"
     ],
     "sai": [
         "tabish",
         "david",
+        "shyam",
         "anoop",
         "kevin",
         "arjun",
-        "abel"
+        "abel",
+        "akshar",
     ],
     "kevin": [
         "rameez",
         "kartik",
         "hari",
-        "sandeep"
+        "sandeep",
+        "hayley"
     ],
     "akshar": [
         "kevin",
         "arjun",
         "kartik",
-        "tabish"
+        "tabish",
+        "abel"
     ],
     "hayley": [
         "kataria",
         "blessen",
         "shyam",
+        "emily"
     ],
     "aswin": [
         "kevin",
+        "sandeep"
+    ],
+    "leah": [
+        "shyam"
+    ],
+    "brinda": [
     ]
 }

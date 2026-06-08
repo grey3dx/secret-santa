@@ -14,6 +14,7 @@ def secret_santa(potentials):
             if (any([len(l) == 0 for l in potentials.keys()])):
                 return {}
     except:
-        return {}
+        print("failed to generate")
+        exit
 
     return ss_map

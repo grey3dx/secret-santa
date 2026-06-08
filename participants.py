@@ -1,12 +1,12 @@
 import csv
 
 class SecretSantaParticipant:
-    def __init__(self, timestamp, username, name, email, address, phone, comments, *args, **kwargs):
+    def __init__(self, timestamp, username, name, phone_number, email, address1, address2, city, state, country, zipcode, comments, *args, **kwargs):
         self.name = name
         self.username = username
         self.email = email
-        self.address = address
-        self.phone_number = phone
+        self.address = ", ".join([x for x in [address1, address2, city, state, country, zipcode] if x])
+        self.phone_number = phone_number
         self.comments = comments
 
     def get_username(self):
@@ -27,7 +27,9 @@ def read_participants(file_path):
 
             for row in reader:
                 if len(row) == len(headers):  # Ensure the number of columns match headers
+                    print(row)
                     participant_data = dict(zip(headers, row))
+                    print(participant_data)
                     participant = SecretSantaParticipant(**participant_data)
                     participants.append(participant)
                 else:
