@@ -1,0 +1,16 @@
+Ho ho ho! You've got a little holiday mission. 🎅
+
+You're gifting: ${recipient_name}
+
+${recipient_details}
+
+Your mission: choose a gift within the budget of $$40 to $$60. 🎄💸 Remember, it's the thought that counts. Let your creativity shine!
+
+Please send your gift promptly so it arrives in time for the celebration—or Santa might put you on next year's naughty list. 📦🚀
+
+Need a hint? Reply to this email and the relay will send your note to your santee without including your address in its headers.
+
+Keep the surprise in this thread. Please skip attachments. Your reply text—including signatures and quoted mail—is passed along, so remove identifying details before sending.
+
+Wishing you a Merry Christmas and a Happy New Year!
+Your Secret Santa Organizer

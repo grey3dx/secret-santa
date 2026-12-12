@@ -1,0 +1,5 @@
+Psst... someone's planning a holiday surprise for you. 🎁
+
+This is your private conversation with your Secret Santa. Want to share a gift hint or ask a question? Just reply to this email.
+
+Your Santa's email address is not included in the relay's outgoing headers. Keep this thread for the conversation; attachments aren't supported. Your reply text—including signatures and quoted mail—is passed along, so remove identifying details before sending.

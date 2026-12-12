@@ -1,2 +1,1 @@
-jinja2
-sendgrid
+# Gmail proxy and legacy draw code use only the Python standard library.

@@ -1,0 +1,16 @@
+services:
+  proxy:
+    build: .
+    env_file: .env.proxy
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - proxy-data:/data
+
+volumes:
+  proxy-data:
