@@ -9,6 +9,18 @@ For each registered pair, two festive emails (HTML with a plain-text fallback) s
 
 The relay sends through Gmail SMTP, polls the same dedicated Gmail account through IMAP, checks the sender and reply-chain headers, and creates a fresh message in the *other person's* conversation. It extracts the incoming plain-text MIME part, escapes it for a festive HTML template, and sends both HTML and plain-text alternatives. It does not try to guess which text is visible in HTML-only replies; those are left unforwarded for operator inspection. The relay does not forward original mail headers, attachments, or remote images. New messages merely addressed to a relay alias are not accepted. SMTP reply headers and matching subjects encourage two Gmail conversations, but no SMTP-based app can guarantee how Gmail or another mail client visually groups threads.
 
+## Verification levels
+
+Run the full offline suite with Python 3.12 and `openssl` installed:
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+`tests/test_email_proxy.py` and `tests/test_test_mode.py` exercise the proxy with simulated transport components. `tests/test_integration_local.py` additionally uses actual `smtplib` over a loopback TLS SMTP socket, actual `imaplib` over a loopback IMAP socket, and a persistent SQLite database. It covers test draw → invitations → reply relay → restart/deduplication, a pre-DATA recipient refusal followed by recovery, and an accepted send interrupted before the database update followed by Sent-folder reconciliation. It generates an ephemeral self-signed certificate, binds only to `127.0.0.1`, uses invented `example.test` addresses, and never contacts Gmail or sends mail to the Internet. CI runs full test discovery (including the legacy-mail guard) and a separate focused protocol-integration check.
+
+**These tests cannot establish that Gmail accepts the account credentials, classifies incoming authentication as expected, stores messages in Sent as expected, threads both conversations in real inboxes, or that the Raspberry Pi image runs on your host.** The opt-in real-world check is the controlled test-mode procedure below with a separate Gmail account and inboxes you own. After explicitly sending test invitations, inspect both inbox conversations, reply on each side, confirm the other participant receives the relay without the sender's address, restart the worker, and inspect `outbox-status` and the Gmail Sent folder for duplicates. No automated test initiates this live check.
+
 ## Setup on a Raspberry Pi or other Docker host
 
 1. Create a **dedicated personal `@gmail.com` account**. Enable 2-Step Verification and create an app password for this app. Google recommends OAuth where practical; app passwords may be unavailable for some account configurations. Do not use your primary personal mailbox.
