@@ -1,0 +1,4 @@
+# Copy this file to test-input.txt (Git ignores it).
+# Put ONE email address you control per line, at least three distinct addresses.
+# Comments beginning with # and blank lines are ignored.
+# Never add real addresses to this tracked example.

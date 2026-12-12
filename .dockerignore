@@ -7,10 +7,14 @@ __pycache__
 *.pyc
 *.csv
 *.html
+!mailtemplate.html
+!proxy_templates/*.html
 *.sqlite3
 *.db
 *.env
 *.env.*
+.env.proxy*
+test-input.txt
 *.json
 *.log
 data

@@ -1,0 +1,5 @@
+Special delivery from your Secret Santa conversation. ✉️
+
+${message}
+
+Want to write back? Reply in this thread. Remove identifying details from your reply text, including signatures and quoted mail.

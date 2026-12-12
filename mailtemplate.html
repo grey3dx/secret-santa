@@ -1,43 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Secret Santa Assignment</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Santa Assignment</title>
 </head>
-
-<body
-    style="font-family: 'Arial', sans-serif; background-color: #f5f5f5; color: #333; text-align: center; padding: 20px;">
-
-    <div
-        style="background-color: #ffffff; max-width: 600px; margin: 0 auto; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);">
-        <h1 style="color: #d9534f;">🎅 Secret Santa 🎁</h1>
-        <p style="font-size: 22px;">Ho Ho Ho, {{ giver.name }}!</p>
-        <p style="font-size: 24px;">Congratulations, you are the chosen one to spread joy and happiness to
-            <strong>{{receiver.name }}</strong> this Christmas!</p>
-        <p style="font-size: 18px;">Your mission, should you choose to accept it, is to find the perfect gift within the
-            budget of $40 to $60. 🎄💸</p>
-        <p style="font-size: 18px;">Remember, it's not about the price but the thought that counts. Santa is watching!
-            🎅✨</p>
-
-        <div style="background-color: #d9534f; color: #ffffff; padding: 10px; border-radius: 5px; margin-top: 15px;">
-            <p style="margin: 0; font-size: 16px;"><strong>Name:</strong> {{ receiver.name }}</p>
-            <p style="margin: 0; font-size: 16px;"><strong>Email:</strong> {{ receiver.email }}</p>
-            <p style="margin: 0; font-size: 16px;"><strong>Address:</strong> {{ receiver.address }}</p>
-            <p style="margin: 0; font-size: 16px;"><strong>Phone Number:</strong> {{ receiver.phone_number }}</p>
-        </div>
-
-        <p style="font-size: 18px;">Let your creativity shine and make this holiday season unforgettable for your Secret
-            Santa recipient.</p>
-        <p style="font-size: 18px;">And here's a little secret... send your gift swiftly, or Santa might add you to the
-            naughty list for next year. 📦🚀</p>
-
-        <p style="font-size: 18px;">Wishing you a Merry Christmas and a Happy New Year!</p>
-        <p style="font-size: 18px;">Best Regards,<br>Your Secret Santa Organizer</p>
-    </div>
-
+<body style="margin:0;padding:0;background:#f5f5f5;color:#333;font-family:Arial,Helvetica,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f5;padding:24px 12px;">
+    <tr><td align="center">
+      <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#fff;border:1px solid #e8dbd8;border-top:6px solid #b83e3a;border-radius:8px;">
+        <tr><td style="padding:32px 36px 12px;text-align:center;">
+          <h1 style="margin:0;color:#b83e3a;font-size:30px;line-height:1.3;">🎅 Secret Santa 🎁</h1>
+          <p style="margin:18px 0 0;font-size:20px;">Ho ho ho, Secret Santa!</p>
+        </td></tr>
+        <tr><td style="padding:12px 36px 32px;font-size:16px;line-height:1.6;">
+          <p style="margin:0 0 20px;text-align:center;">You've been chosen to bring a little holiday cheer to <strong>${recipient_name}</strong>.</p>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#b83e3a;border-radius:6px;">
+            <tr><td style="padding:16px 20px;color:#fff;font-size:19px;line-height:1.4;">
+              <span style="font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;">Your giftee</span><br>
+              <strong>${recipient_name}</strong>
+            </td></tr>
+          </table>
+          ${recipient_details}
+          <p style="margin:24px 0 12px;">Your mission: choose a gift within the budget of $$40 to $$60. 🎄💸</p>
+          <p style="margin:0 0 12px;">Remember: it's the thought that counts. Let your creativity shine and make this holiday season special.</p>
+          <p style="margin:0 0 12px;">Please send your gift promptly so it arrives in time for the celebration—or Santa might put you on next year's naughty list. 📦🚀</p>
+          <p style="margin:0 0 12px;">Need a hint? <strong>Reply to this email</strong> to reach your giftee through the relay; it won't include your address in its outgoing headers.</p>
+          <p style="margin:0;">Keep the surprise in this thread, and please skip attachments.</p>
+        </td></tr>
+        <tr><td style="padding:18px 36px;border-top:1px solid #eee1df;color:#555;font-size:13px;line-height:1.5;">
+          Your reply text—including signatures and quoted mail—is passed along. Remove identifying details before sending.<br><br>
+          Wishing you a Merry Christmas and a Happy New Year!<br>Your Secret Santa Organizer
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
 </body>
-
 </html>

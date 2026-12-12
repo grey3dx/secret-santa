@@ -1,7 +1,16 @@
-Your Secret Santa assignment
+Ho ho ho! You've got a little holiday mission. 🎅
 
-You are gifting: ${recipient_name}
+You're gifting: ${recipient_name}
 
-Reply to this email to message your santee through the Secret Santa relay. Your email address will not be included in the message sent to them. Do not reveal identifying details in your signature or message if you wish to remain anonymous.
+${recipient_details}
 
-Keep this conversation in this email thread. Only plain-text replies without attachments are relayed. If you did not expect this message, contact the organizer.
+Your mission: choose a gift within the budget of $$40 to $$60. 🎄💸 Remember, it's the thought that counts. Let your creativity shine!
+
+Please send your gift promptly so it arrives in time for the celebration—or Santa might put you on next year's naughty list. 📦🚀
+
+Need a hint? Reply to this email and the relay will send your note to your santee without including your address in its headers.
+
+Keep the surprise in this thread. Please skip attachments. Your reply text—including signatures and quoted mail—is passed along, so remove identifying details before sending.
+
+Wishing you a Merry Christmas and a Happy New Year!
+Your Secret Santa Organizer

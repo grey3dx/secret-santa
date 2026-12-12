@@ -26,3 +26,6 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: false
+      - run: docker build -t secret-santa-proxy:smoke .
+      - run: docker run --rm secret-santa-proxy:smoke python -c "from email_proxy import render_html; assert 'Gifted' in render_html('santa', recipient_name='Gifted')"
+      - run: docker run --rm secret-santa-proxy:smoke python -c "from email_proxy import draw_test_pairs; assert len(draw_test_pairs(['a@example.com', 'b@example.com', 'c@example.com'])) == 3"

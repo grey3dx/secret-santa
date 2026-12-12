@@ -1,0 +1,19 @@
+# Run separately from the production compose file with a separate Gmail account.
+name: secret-santa-test
+services:
+  proxy-test:
+    build: .
+    env_file: .env.proxy.test
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - proxy-test-data:/data
+    command: ["python", "email_proxy.py", "--db", "/data/test-proxy.sqlite3", "serve"]
+
+volumes:
+  proxy-test-data:
