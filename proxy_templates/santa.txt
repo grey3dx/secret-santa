@@ -1,0 +1,7 @@
+Your Secret Santa assignment
+
+You are gifting: ${recipient_name}
+
+Reply to this email to message your santee through the Secret Santa relay. Your email address will not be included in the message sent to them. Do not reveal identifying details in your signature or message if you wish to remain anonymous.
+
+Keep this conversation in this email thread. Only plain-text replies without attachments are relayed. If you did not expect this message, contact the organizer.

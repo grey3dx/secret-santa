@@ -1,5 +1,11 @@
+# Local Gmail credentials and proxy state
 sendgrid.env
-sendgrid.env
-sendgrid.env
-sendgrid.env
-sendgrid.env
+.env.proxy
+.env.proxy.*
+!.env.proxy.example
+.env/
+data/
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+*.py[cod]
